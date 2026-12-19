@@ -31,8 +31,8 @@ Tus-Checksum-Algorithm: sha1,sha256,md5
 
 ## Requirements
 
-- Lammergeier compiler (`lamc`) 4.0 or newer (`>=4.0, <5`).
-- `@lam/vulture` 3.0.0. The release Git ref is pinned in `lamlib.toml`.
+- Lammergeier compiler (`lamc`) 5.0 or newer (`>=5.0, <6`).
+- `@lam/vulture` 3.8.0. The release Git ref is pinned in `lamlib.toml`.
 - `github.com/google/uuid` v1.6.0. This matches the version used by the former
   central standard-library module.
 
@@ -41,13 +41,13 @@ Tus-Checksum-Algorithm: sha1,sha256,md5
 Install the 3.0.1 Git release directly:
 
 ```bash
-lamc install https://github.com/thallium-solutions/lam-vulture-tus-plugin.git@3.0.5
+lamc install https://github.com/thallium-solutions/lam-vulture-tus-plugin.git@3.1.0
 ```
 
 After registry publication, install by scoped package name:
 
 ```bash
-lamc install @lam/vulture/tus-plugin@3.0.5
+lamc install @lam/vulture/tus-plugin@3.1.0
 ```
 
 The package manifest resolves `@lam/vulture` from its pinned 2.0.1 Git ref.

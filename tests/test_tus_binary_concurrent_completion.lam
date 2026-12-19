@@ -190,9 +190,7 @@ func main() {
 
     untyped: Server = Server()
     probe: UntypedProbe = UntypedProbe()
-    # The README's form: an untyped lambda. (Its body calls a method:
-    # `lambda upload: calls.append(...)` does not build with lamc 4.14.0,
-    # /tmp/lam-pkg-compiler-bugs/lambda_append_body.lam.)
+    # The README's form: an untyped lambda.
     untyped.ctx["__tusComplete"] = lambda upload: probe.record(upload)
     _ = tusUploads(untyped, "/uploads", store + "-untyped", 0).unwrap()
     _ = untyped.listenBackground(0).unwrap()
